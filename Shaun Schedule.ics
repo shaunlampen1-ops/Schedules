@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:shaun-20261116@shaun-schedule
-DTSTAMP:20261127T114826Z
+DTSTAMP:20261128T115623Z
 DTSTART;TZID=America/Toronto:20261116T080000
 DTEND;TZID=America/Toronto:20261116T090000
 SUMMARY:Shaun – Dr. Bedoya – Trauma
@@ -33,7 +33,7 @@ DESCRIPTION:Original cell value: Shaun (AM and PM) | Tab: Nov 16-20 | Team:
 END:VEVENT
 BEGIN:VEVENT
 UID:shaun-20261117@shaun-schedule
-DTSTAMP:20261127T114826Z
+DTSTAMP:20261128T115623Z
 DTSTART;TZID=America/Toronto:20261117T080000
 DTEND;TZID=America/Toronto:20261117T090000
 SUMMARY:Shaun – Dr. Campbell – HDH OR
@@ -43,7 +43,7 @@ DESCRIPTION:Original cell value: Shaun/Val/Britney (AM and PM) | Tab: Nov 1
 END:VEVENT
 BEGIN:VEVENT
 UID:shaun-20261118@shaun-schedule
-DTSTAMP:20261127T114826Z
+DTSTAMP:20261128T115623Z
 DTSTART;TZID=America/Toronto:20261118T080000
 DTEND;TZID=America/Toronto:20261118T090000
 SUMMARY:Shaun – Dr. Campbell – KGH OR
@@ -53,25 +53,25 @@ DESCRIPTION:Original cell value: Shaun/Britney (AM and PM) | Tab: Nov 16-20
 END:VEVENT
 BEGIN:VEVENT
 UID:shaun-20261119@shaun-schedule
-DTSTAMP:20261127T114826Z
+DTSTAMP:20261128T115623Z
 DTSTART;TZID=America/Toronto:20261119T080000
 DTEND;TZID=America/Toronto:20261119T090000
-SUMMARY:Shaun – Team B Resident Research 1/2 Day
+SUMMARY:Shaun – Shaun QCARE+
 DESCRIPTION:Original cell value: Shaun QCARE+ | Tab: Nov 16-20 | Team: Team
   B | Event: Team B Resident Research 1/2 Day | Role: Resident/Clerk
 END:VEVENT
 BEGIN:VEVENT
 UID:shaun-20261123@shaun-schedule
-DTSTAMP:20261127T114826Z
+DTSTAMP:20261128T115623Z
 DTSTART;TZID=America/Toronto:20261123T080000
 DTEND;TZID=America/Toronto:20261123T090000
-SUMMARY:Shaun – Team B Resident Vacation
+SUMMARY:Shaun – Val\, Shaun post call
 DESCRIPTION:Original cell value: Val\, Shaun post call | Tab: Nov 23-27 | T
  eam: Team B | Event: Team B Resident Vacation | Role: Clinic/OR
 END:VEVENT
 BEGIN:VEVENT
 UID:shaun-20261124@shaun-schedule
-DTSTAMP:20261127T114826Z
+DTSTAMP:20261128T115623Z
 DTSTART;TZID=America/Toronto:20261124T080000
 DTEND;TZID=America/Toronto:20261124T090000
 SUMMARY:Shaun – Dr. Diaz – Clinic
@@ -81,7 +81,7 @@ DESCRIPTION:Original cell value: Shaun/Yousif (AM and PM) | Tab: Nov 23-27
 END:VEVENT
 BEGIN:VEVENT
 UID:shaun-20261125@shaun-schedule
-DTSTAMP:20261127T114826Z
+DTSTAMP:20261128T115623Z
 DTSTART;TZID=America/Toronto:20261125T080000
 DTEND;TZID=America/Toronto:20261125T090000
 SUMMARY:Shaun – Dr. Campbell – KGH OR
@@ -91,16 +91,16 @@ DESCRIPTION:Original cell value: Shaun/Nikan (AM and PM) | Tab: Nov 23-27 |
 END:VEVENT
 BEGIN:VEVENT
 UID:shaun-20261127@shaun-schedule
-DTSTAMP:20261127T114826Z
+DTSTAMP:20261128T115623Z
 DTSTART;TZID=America/Toronto:20261127T080000
 DTEND;TZID=America/Toronto:20261127T090000
-SUMMARY:Shaun – Team B Resident Vacation
+SUMMARY:Shaun – Val\, Shaun Team A
 DESCRIPTION:Original cell value: Val\, Shaun Team A | Tab: Nov 23-27 | Team
  : Team B | Event: Team B Resident Vacation | Role: Clinic/OR
 END:VEVENT
 BEGIN:VEVENT
 UID:shaun-20261130@shaun-schedule
-DTSTAMP:20261127T114826Z
+DTSTAMP:20261128T115623Z
 DTSTART;TZID=America/Toronto:20261130T080000
 DTEND;TZID=America/Toronto:20261130T090000
 SUMMARY:Shaun – Dr. Campbell – Clinic
@@ -110,7 +110,7 @@ DESCRIPTION:Original cell value: Shaun (AM and PM) | Tab: Nov 30-Dec 4 | Te
 END:VEVENT
 BEGIN:VEVENT
 UID:shaun-20261201@shaun-schedule
-DTSTAMP:20261127T114826Z
+DTSTAMP:20261128T115623Z
 DTSTART;TZID=America/Toronto:20261201T080000
 DTEND;TZID=America/Toronto:20261201T090000
 SUMMARY:Shaun – Dr. Campbell – HDH OR
@@ -120,7 +120,7 @@ DESCRIPTION:Original cell value: Shaun/Amelia (AM and PM) | Tab: Nov 30-Dec
 END:VEVENT
 BEGIN:VEVENT
 UID:shaun-20261202@shaun-schedule
-DTSTAMP:20261127T114826Z
+DTSTAMP:20261128T115623Z
 DTSTART;TZID=America/Toronto:20261202T080000
 DTEND;TZID=America/Toronto:20261202T090000
 SUMMARY:Shaun – Dr. Diaz – HDH OR
@@ -129,17 +129,17 @@ DESCRIPTION:Original cell value: Shaun (AM and PM) | Tab: Nov 30-Dec 4 | Te
 END:VEVENT
 BEGIN:VEVENT
 UID:shaun-20261203@shaun-schedule
-DTSTAMP:20261127T114826Z
+DTSTAMP:20261128T115623Z
 DTSTART;TZID=America/Toronto:20261203T080000
 DTEND;TZID=America/Toronto:20261203T090000
-SUMMARY:Shaun – Team B Resident Vacation
+SUMMARY:Shaun – Half Day\, Val covering team D\, Shaun away in AM
 DESCRIPTION:Original cell value: Half Day\, Val covering team D\, Shaun awa
  y in AM | Tab: Nov 30-Dec 4 | Team: Team B | Event: Team B Resident Vacati
  on | Role: Clinic/OR
 END:VEVENT
 BEGIN:VEVENT
 UID:shaun-20261208@shaun-schedule
-DTSTAMP:20261127T114826Z
+DTSTAMP:20261128T115623Z
 DTSTART;TZID=America/Toronto:20261208T080000
 DTEND;TZID=America/Toronto:20261208T090000
 SUMMARY:Shaun – Dr. Campbell – HDH OR
@@ -148,7 +148,7 @@ DESCRIPTION:Original cell value: Shaun (AM and PM) | Tab: Dec 7-11 | Team:
 END:VEVENT
 BEGIN:VEVENT
 UID:shaun-20261209@shaun-schedule
-DTSTAMP:20261127T114826Z
+DTSTAMP:20261128T115623Z
 DTSTART;TZID=America/Toronto:20261209T080000
 DTEND;TZID=America/Toronto:20261209T090000
 SUMMARY:Shaun – Dr. Diaz – HDH OR
