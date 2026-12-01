@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:shaun-20261130@shaun-schedule
-DTSTAMP:20261130T114732Z
+DTSTAMP:20261201T114902Z
 DTSTART;TZID=America/Toronto:20261130T080000
 DTEND;TZID=America/Toronto:20261130T090000
 SUMMARY:Shaun – Dr. Campbell – Clinic
@@ -34,7 +34,7 @@ DESCRIPTION:Original cell value: Shaun/Nikan (AM and PM) | Tab: Nov 30-Dec
 END:VEVENT
 BEGIN:VEVENT
 UID:shaun-20261201@shaun-schedule
-DTSTAMP:20261130T114732Z
+DTSTAMP:20261201T114902Z
 DTSTART;TZID=America/Toronto:20261201T080000
 DTEND;TZID=America/Toronto:20261201T090000
 SUMMARY:Shaun – Dr. Campbell – HDH OR
@@ -44,7 +44,7 @@ DESCRIPTION:Original cell value: Shaun/Amelia (AM and PM) | Tab: Nov 30-Dec
 END:VEVENT
 BEGIN:VEVENT
 UID:shaun-20261202@shaun-schedule
-DTSTAMP:20261130T114732Z
+DTSTAMP:20261201T114902Z
 DTSTART;TZID=America/Toronto:20261202T080000
 DTEND;TZID=America/Toronto:20261202T090000
 SUMMARY:Shaun – Dr. Diaz – HDH OR
@@ -53,7 +53,7 @@ DESCRIPTION:Original cell value: Shaun (AM and PM) | Tab: Nov 30-Dec 4 | Te
 END:VEVENT
 BEGIN:VEVENT
 UID:shaun-20261203@shaun-schedule
-DTSTAMP:20261130T114732Z
+DTSTAMP:20261201T114902Z
 DTSTART;TZID=America/Toronto:20261203T080000
 DTEND;TZID=America/Toronto:20261203T090000
 SUMMARY:Shaun – Half Day\, Val covering team D\, Shaun away in AM
@@ -63,16 +63,17 @@ DESCRIPTION:Original cell value: Half Day\, Val covering team D\, Shaun awa
 END:VEVENT
 BEGIN:VEVENT
 UID:shaun-20261208@shaun-schedule
-DTSTAMP:20261130T114732Z
+DTSTAMP:20261201T114902Z
 DTSTART;TZID=America/Toronto:20261208T080000
 DTEND;TZID=America/Toronto:20261208T090000
 SUMMARY:Shaun – Dr. Campbell – HDH OR
-DESCRIPTION:Original cell value: Shaun (AM and PM) | Tab: Dec 7-11 | Team: 
- Team B | Doctor: Dr. Campbell | Location: HDH OR | Role: Resident/Clerk
+DESCRIPTION:Original cell value: Shaun/ JasonF (AM and PM) | Tab: Dec 7-11 
+ | Team: Team B | Doctor: Dr. Campbell | Location: HDH OR | Role: Resident/
+ Clerk
 END:VEVENT
 BEGIN:VEVENT
 UID:shaun-20261209@shaun-schedule
-DTSTAMP:20261130T114732Z
+DTSTAMP:20261201T114902Z
 DTSTART;TZID=America/Toronto:20261209T080000
 DTEND;TZID=America/Toronto:20261209T090000
 SUMMARY:Shaun – Dr. Diaz – HDH OR
