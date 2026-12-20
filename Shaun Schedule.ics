@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:shaun-20261207@shaun-schedule
-DTSTAMP:20261219T114909Z
+DTSTAMP:20261220T114843Z
 DTSTART;TZID=America/Toronto:20261207T080000
 DTEND;TZID=America/Toronto:20261207T090000
 SUMMARY:Shaun – Shaun Team D
@@ -33,7 +33,7 @@ DESCRIPTION:Original cell value: Shaun Team D | Tab: Dec 7-11 | Team: Team
 END:VEVENT
 BEGIN:VEVENT
 UID:shaun-20261208@shaun-schedule
-DTSTAMP:20261219T114909Z
+DTSTAMP:20261220T114843Z
 DTSTART;TZID=America/Toronto:20261208T080000
 DTEND;TZID=America/Toronto:20261208T090000
 SUMMARY:Shaun – Dr. Campbell – HDH OR
@@ -43,7 +43,7 @@ DESCRIPTION:Original cell value: AM: Shaun/Amelia JasonF /Jonathan\; PM: Sh
 END:VEVENT
 BEGIN:VEVENT
 UID:shaun-20261209@shaun-schedule
-DTSTAMP:20261219T114909Z
+DTSTAMP:20261220T114843Z
 DTSTART;TZID=America/Toronto:20261209T080000
 DTEND;TZID=America/Toronto:20261209T090000
 SUMMARY:Shaun – Dr. Diaz – HDH OR
@@ -53,7 +53,7 @@ DESCRIPTION:Original cell value: Shaun/Amelia/Desai (AM and PM) | Tab: Dec
 END:VEVENT
 BEGIN:VEVENT
 UID:shaun-20261210@shaun-schedule
-DTSTAMP:20261219T114909Z
+DTSTAMP:20261220T114843Z
 DTSTART;TZID=America/Toronto:20261210T080000
 DTEND;TZID=America/Toronto:20261210T090000
 SUMMARY:Shaun – Dr. Diaz – Clinic
@@ -61,48 +61,8 @@ DESCRIPTION:Original cell value: Shaun/Jonathan (AM) | Tab: Dec 7-11 | Team
  : Team B | Doctor: Dr. Diaz | Location: Clinic | Role: Resident/Clerk
 END:VEVENT
 BEGIN:VEVENT
-UID:shaun-20261214@shaun-schedule
-DTSTAMP:20261219T114909Z
-DTSTART;TZID=America/Toronto:20261214T080000
-DTEND;TZID=America/Toronto:20261214T090000
-SUMMARY:Shaun – Dr. Diaz – HDH OR
-DESCRIPTION:Original cell value: Shaun/Dharm (AM and PM) | Tab: Dec 14-18 |
-  Team: Team B | Doctor: Dr. Diaz | Location: HDH OR | Role: Resident/Clerk
-END:VEVENT
-BEGIN:VEVENT
-UID:shaun-20261215@shaun-schedule
-DTSTAMP:20261219T114909Z
-DTSTART;TZID=America/Toronto:20261215T080000
-DTEND;TZID=America/Toronto:20261215T090000
-SUMMARY:Shaun – Dr. Diaz – FRACTURE CLINIC
-DESCRIPTION:Original cell value: Shaun/Dharm (AM and PM) | Tab: Dec 14-18 |
-  Team: Team B | Doctor: Dr. Diaz | Location: FRACTURE CLINIC | Role: Resid
- ent/Clerk
-END:VEVENT
-BEGIN:VEVENT
-UID:shaun-20261217@shaun-schedule
-DTSTAMP:20261219T114909Z
-DTSTART;TZID=America/Toronto:20261217T080000
-DTEND;TZID=America/Toronto:20261217T090000
-SUMMARY:Shaun – Mike\, Marko\, Shaun - Oral cases with Borschneck in am.\
- , Shaun/Amelia
-DESCRIPTION:Original cell value: Mike\, Marko\, Shaun - Oral cases with Bor
- schneck in am.\, Shaun/Amelia | Tab: Dec 14-18 | Team: Team A | Event: Tea
- m A Resident Research 1/2 Day | Role: Clinic/OR | Also: Trauma Room (Shaun
- /Amelia\, AM\, Team D)
-END:VEVENT
-BEGIN:VEVENT
-UID:shaun-20261218@shaun-schedule
-DTSTAMP:20261219T114909Z
-DTSTART;TZID=America/Toronto:20261218T080000
-DTEND;TZID=America/Toronto:20261218T090000
-SUMMARY:Shaun – Shaun post call
-DESCRIPTION:Original cell value: Shaun post call | Tab: Dec 14-18 | Team: T
- eam C | Event: Team C Resident Vacation | Role: Clinic/OR
-END:VEVENT
-BEGIN:VEVENT
 UID:shaun-20261221@shaun-schedule
-DTSTAMP:20261219T114909Z
+DTSTAMP:20261220T114843Z
 DTSTART;TZID=America/Toronto:20261221T080000
 DTEND;TZID=America/Toronto:20261221T090000
 SUMMARY:Shaun – Trauma Room
@@ -111,7 +71,7 @@ DESCRIPTION:Original cell value: Shaun/Kaden (AM) | Tab: Dec 21-25 | Team:
 END:VEVENT
 BEGIN:VEVENT
 UID:shaun-20261222@shaun-schedule
-DTSTAMP:20261219T114909Z
+DTSTAMP:20261220T114843Z
 DTSTART;TZID=America/Toronto:20261222T080000
 DTEND;TZID=America/Toronto:20261222T090000
 SUMMARY:Shaun – Shaun/Kaden Post
@@ -120,7 +80,7 @@ DESCRIPTION:Original cell value: Shaun/Kaden Post | Tab: Dec 21-25 | Team:
 END:VEVENT
 BEGIN:VEVENT
 UID:shaun-20261228@shaun-schedule
-DTSTAMP:20261219T114909Z
+DTSTAMP:20261220T114843Z
 DTSTART;TZID=America/Toronto:20261228T080000
 DTEND;TZID=America/Toronto:20261228T090000
 SUMMARY:Shaun – Shaun\, Aziz\, Val\, Majeed\, Boughn\, Kaden\, Henley\, J
